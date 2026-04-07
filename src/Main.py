@@ -7,3 +7,5 @@ class Noeud:
         self.joueurs = [joueur]
         self.gauche = None
         self.droite = None
+
+    
